@@ -1,6 +1,6 @@
 module github.com/kedacore/keda/v2
 
-go 1.25.0
+go 1.25.7
 
 replace (
 	// pin k8s.io to v0.34.3 & sigs.k8s.io/controller-runtime to v0.22.4
@@ -293,7 +293,7 @@ require (
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mattn/go-runewidth v0.0.19 // indirect
-	github.com/microsoft/go-mssqldb v1.9.6
+	github.com/microsoft/go-mssqldb v1.9.8
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
 	github.com/moby/spdystream v0.5.0 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect

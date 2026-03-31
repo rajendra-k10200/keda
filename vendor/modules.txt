@@ -1560,7 +1560,7 @@ github.com/signalfx/signalfx-go/idtool
 # github.com/sirupsen/logrus v1.9.4
 ## explicit; go 1.17
 github.com/sirupsen/logrus
-# github.com/solarwinds/swo-sdk-go/swov1 v0.13.1
+# github.com/solarwinds/swo-sdk-go/swov1 v0.13.2
 ## explicit; go 1.22
 github.com/solarwinds/swo-sdk-go/swov1
 github.com/solarwinds/swo-sdk-go/swov1/internal/config
